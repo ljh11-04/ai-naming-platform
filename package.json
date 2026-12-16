@@ -1,0 +1,21 @@
+{
+  "name": "ai-naming-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI 起名平台：多模型（豆包/DeepSeek/通义千问/Kimi）流式起名 + Supabase 历史记录，部署于 Vercel",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "node scripts/local-dev-server.js",
+    "start": "node scripts/local-dev-server.js",
+    "vercel:dev": "npx vercel dev",
+    "test": "node test/run-tests.js",
+    "demo": "node test/demo-server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "dotenv": "^16.4.5"
+  }
+}

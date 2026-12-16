@@ -1,0 +1,20 @@
+# 依赖
+node_modules/
+
+# 环境变量与密钥（绝对不能提交到 GitHub）
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vercel 本地链接目录
+.vercel
+
+# 日志与系统文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.log
+.DS_Store
+Thumbs.db
