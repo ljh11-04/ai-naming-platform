@@ -1,0 +1,5 @@
+# Windows 批处理脚本在仓库与导出的压缩包中统一使用 CRLF 换行，避免 cmd 解析异常
+*.bat text eol=crlf
+*.cmd text eol=crlf
+# Shell 脚本统一使用 LF
+*.sh text eol=lf
