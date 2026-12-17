@@ -25,6 +25,12 @@ create index if not exists idx_name_history_created_at
 -- 2.1 开启 RLS（Supabase 新建表默认可能已开启，这里显式确保）
 alter table name_history enable row level security;
 
+-- 2.2 表级权限授予（重要：新版 Supabase 不会自动把表权限授予 anon 角色，
+--     只建 RLS 策略而不 GRANT 会报 42501 permission denied for table。
+--     下面授予匿名角色“插入 + 查询”所需的最小表权限，以及自增序列的使用权限。）
+grant select, insert on public.name_history to anon;
+grant usage, select on sequence public.name_history_id_seq to anon;
+
 -- ------------------------------------------------------------
 -- 方案 A：课堂调试最快跑通（二选一，推荐先用于本地/课堂演示）
 -- 直接关闭 RLS，anon 密钥即可读写。
