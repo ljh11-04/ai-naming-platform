@@ -67,7 +67,7 @@ npm run dev
 
 | 模型 | baseURL（OpenAI 兼容网关） | 默认 model（可被环境变量覆盖） | 密钥环境变量 |
 |---|---|---|---|
-| 豆包·火山方舟 | `https://ark.cn-beijing.volces.com/api/v1` | `doubao-seed-2-1-pro-260915`（也可填 `ep-xxxx` 接入点 ID） | `DOUBAO_API_KEY` |
+| 豆包·火山方舟 | `https://ark.cn-beijing.volces.com/api/v1` | `doubao-seed-2-2-turbo-261215`（也可填 `ep-xxxx` 接入点 ID） | `DOUBAO_API_KEY` |
 | DeepSeek | `https://api.deepseek.com/v1` | `deepseek-v4-flash` | `DEEPSEEK_API_KEY` |
 | 通义千问 DashScope | `https://dashscope.aliyuncs.com/compatible-mode/v1` | `qwen-plus` | `QWEN_API_KEY` |
 | Kimi·月之暗面 | `https://api.moonshot.cn/v1` | `moonshot-v1-8k` | `KIMI_API_KEY` |

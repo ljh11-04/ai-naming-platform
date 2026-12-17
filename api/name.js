@@ -22,7 +22,7 @@ const modelConfigMap = {
     label: '豆包（火山方舟）',
     baseURL: process.env.DOUBAO_BASE_URL || 'https://ark.cn-beijing.volces.com/api/v1',
     apiKey: process.env.DOUBAO_API_KEY || '',
-    model: process.env.DOUBAO_MODEL || 'doubao-seed-2-1-pro-260915',
+    model: process.env.DOUBAO_MODEL || 'doubao-seed-2-2-turbo-261215',
     apiKeyEnv: 'DOUBAO_API_KEY',
   },
   deepseek: {
